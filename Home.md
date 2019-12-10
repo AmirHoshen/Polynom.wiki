@@ -1,3 +1,4 @@
+![](https://github.com/AmirHoshen/Polynom/blob/master/Project_PolynomIMG.png)
 Welcome to the Polynom wiki!
 ### authors: Amir Hoshen & Peleg Zoborovsky
 
