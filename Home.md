@@ -1,4 +1,4 @@
-# Welcome to the Polynom wiki!
+![](file:///C:/Users/miros/OneDrive/Desktop/Project_PolynomIMG.png)# Welcome to the Polynom wiki!
 ### authors: Amir Hoshen & Peleg Zoborovsky
 
 
