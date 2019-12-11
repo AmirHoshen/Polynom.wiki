@@ -144,4 +144,53 @@ printing the result Polynom using decimal format, maximum 2 numbers after the de
 
 
 ## ComplexFunction Functionality:
+
+### public ComplexFunction():
+creates an empty ComplexFunction with left and right being null and the operator assigned to Error
+so it wouldn't work in any case unless modified to be functioning.
+### public ComplexFunction(String op, function left, function right):
+takes a string as operator input and if its a correct string it will assign the operator to it and create a left function
+corresponding to the order it was inserted left function and right after.
+### public ComplexFunction(Operation op, function left, function right):
+takes the operator and assigns it to the operator of the ComplexFunction and assigns left function to the left of ComplexFunction and the right the same way to the right of ComplexFunction.  
+### public ComplexFunction(function function):
+Takes Function and builds a ComplexFunction according to the object type:
+for a Monom would create a ComplexFunction with the none operator and the Monom to be the left function same for the Polynom and if its a ComplexFunction it copies the parameters to a new one.
+### public static boolean isBalanced(String s):
+checking with two stacks the number of '(' and ')' in a string and if there are unbalanced number of bracket it would return false and if in some point in the search there are more ')' than '(' so it would also return false otherwise true.
+### public void plus(function f1):
+creates new ComplexFunction if there is right function and assigns the old one to be the left function of the new one and adds the operator Plus to the new one corresponding to the function and if the right of the current ComplexFunction is null assigns Plus operator the the current one and the new function to be in the right. 
+### public void mul(function f1):
+creates new ComplexFunction if there is right function and assigns the old one to be the left function of the new one and adds the operator Times to the new one corresponding to the function and if the right of the current ComplexFunction is null assigns Times operator the the current one and the new function to be in the right. 
+### public void div(function f1):
+creates new ComplexFunction if there is right function and assigns the old one to be the left function of the new one and adds the operator Divid to the new one corresponding to the function and if the right of the current ComplexFunction is null assigns Divid operator the the current one and the new function to be in the right. 
+### public void max(function f1):
+creates new ComplexFunction if there is right function and assigns the old one to be the left function of the new one and adds the operator Max to the new one corresponding to the function and if the right of the current ComplexFunction is null assigns Max operator the the current one and the new function to be in the right. 
+### public void min(function f1):
+creates new ComplexFunction if there is right function and assigns the old one to be the left function of the new one and adds the operator Min to the new one corresponding to the function and if the right of the current ComplexFunction is null assigns Min operator the the current one and the new function to be in the right. 
+### public void comp(function f1):
+creates new ComplexFunction if there is right function and assigns the old one to be the left function of the new one and adds the operator Comp to the new one corresponding to the function and if the right of the current ComplexFunction is null assigns Comp operator the the current one and the new function to be in the right. 
+### public function left():
+returns the left function of ComplexFunction.
+### public function right():
+returns the right function of ComplexFunction.
+### public Operation getOp():
+returns the Operator function of ComplexFunction.
+### public double f(double x):
+returns a number according to the left and right functions recursively and if it's divide it would check if the rifht f(x)
+doesn't return zero if it does it would throw ArithmeticException saying you can't preform the operation.
+### public function initFromString(String s):
+return a new ComplexFunction by using initFromString where it assumes the operator is the first thing the string contains
+and looks for the first opening bracket and the comma of the corresponding bracket and recursively sends the inside of
+the brackets to the same Function until it gets only Polynom looking string to end the recursion and returns the ComplexFunction that started it all.  
+### public int commaFinder(String s):
+commaFinder is looking for the comma that belongs to the first bracket we count the first bracket and each bracket after the first makes the comma after it invisible and only after it would get the closing bracket it would go back to keep looking for the comma of the first bracket using break to stop extra search and less operations.
+### public function copy():
+copies the current ComplexFunction
+### public String toString():
+Creates a String with each operation and the inner left and right String of the functions according to their toString() function if it a Polynom or Monom Would be using their own toString to create a string of the object.
+### public String Operation(Operation operation):
+Operation returns the string according to its relevant Case Example: if operation = Plus it would return the String "plus"
+### public boolean equals(Object obj):
+checks for equal objects of the same type may be plus(2x,x) == mul(3x,1) etc.
 ***
